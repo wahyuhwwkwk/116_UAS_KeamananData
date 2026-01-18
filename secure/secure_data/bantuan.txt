@@ -1,0 +1,6 @@
+Dokumentasi Bantuan:
+
+1. Hanya file yang di-whitelist yang dapat diakses
+2. UUID digunakan sebagai pengganti nama file
+3. Validasi path mencegah serangan LFI
+4. Semua input disanitasi

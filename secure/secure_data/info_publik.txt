@@ -1,0 +1,4 @@
+Informasi Publik:
+- File ini aman untuk dibaca
+- Semua akses dicatat
+- Path traversal dicegah

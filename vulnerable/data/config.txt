@@ -1,0 +1,6 @@
+# File Konfigurasi
+Database: localhost
+User: admin
+Password: rahasia123
+
+PERINGATAN: File ini seharusnya tidak dapat diakses!
